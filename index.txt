@@ -1,0 +1,12 @@
+Project Name : Libris: A Credit- Based Peer- to-Peer Academic Exchange
+
+
+Date : 4 Febraury 2026
+
+
+Description : Libris : A credit-based peer-to-peer academic exchange platform
+              that helps students list, request, and exchange academic resources
+              like books and study materials safely within a trusted community.
+
+
+Author : Sidhant Sharma (Frontend Developer)
